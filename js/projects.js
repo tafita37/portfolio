@@ -14,7 +14,7 @@ const PROJECTS = [
         tags: ['HTML', 'CSS', 'JavaScript'],
         bgGradient: 'linear-gradient(135deg, rgba(124,58,237,0.2), rgba(6,182,212,0.2))',
         status: 'completed',
-        links: { demo: 'index.html', github: 'https://github.com' },
+        links: { demo: 'index.html', github: 'https://github.com/tafita37/portfolio' },
         screenshots: [
             {
                 src: 'assets/img/projects/portfolio/index.jpeg',
