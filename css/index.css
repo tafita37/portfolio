@@ -455,6 +455,7 @@ body.gallery-open .navbar {
     position: absolute; inset: 0;
     background: var(--gradient);
     opacity: 0.04;
+    pointer-events: none;
 }
 .cta-box h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); margin-bottom: 14px; }
 .cta-box p { color: var(--text-secondary); max-width: 500px; margin: 0 auto 30px; }
