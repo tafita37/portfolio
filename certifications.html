@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Certifications et diplomes obtenus par RANDRIAMBOLOLONA Tafita Anael.">
+    <title>RTA | Certifications & Diplomes</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/certifications.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="container">
+            <a href="index.html" class="nav-logo" aria-label="Accueil">
+                <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                    <span class="nav-logo-title">Tafita Anael</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">🏠 Accueil</a></li>
+                <li><a href="about.html" class="nav-link">👤 A propos</a></li>
+                <li><a href="projects.html" class="nav-link">🚀 Projets</a></li>
+                <li><a href="skills.html" class="nav-link">⚡ Competences</a></li>
+                <li><a href="certifications.html" class="nav-link">🎓 Certifications</a></li>
+                <li><a href="contact.html" class="nav-link">✉️ Contact</a></li>
+            </ul>
+            <div class="nav-avatar-wrap">
+                <div class="nav-avatar" title="Photo de profil" aria-label="Photo de profil">
+                    <div class="nav-avatar-placeholder">RTA</div>
+                    <img src="assets/img/profile-pic.jpg" alt="Photo de profil" class="nav-avatar-img visible" id="navAvatarImg">
+                </div>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer le theme clair" aria-pressed="false" title="Activer le theme clair">
+                    <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-text">Sombre</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="cert-hero" aria-label="En-tete certifications et diplomes">
+            <div class="container">
+                <div class="section-tag">Parcours</div>
+                <h1 class="section-title">Certifications & <span class="gradient-text">Diplomes</span></h1>
+                <p class="section-subtitle">Retrouve mes certifications et diplomes obtenus. Clique sur une image pour l'afficher en grand.</p>
+            </div>
+        </section>
+
+        <section class="cert-section" aria-label="Liste des certifications et diplomes">
+            <div class="container">
+                <div class="cert-filters" role="tablist" aria-label="Filtrer les credentials">
+                    <button class="cert-filter active" data-filter="all" type="button">Tous</button>
+                    <button class="cert-filter" data-filter="certification" type="button">Certifications</button>
+                    <button class="cert-filter" data-filter="diplome" type="button">Diplomes</button>
+                </div>
+                <div class="cert-grid" id="certGrid" aria-live="polite">
+                    <div class="cert-loading">Chargement...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cert-modal" id="certModal" aria-hidden="true">
+        <div class="cert-modal-backdrop" data-cert-close="true"></div>
+        <div class="cert-modal-dialog" role="dialog" aria-modal="true" aria-label="Apercu certification ou diplome">
+            <button class="cert-modal-close" id="certModalClose" type="button" aria-label="Fermer">✕</button>
+            <button class="cert-nav cert-prev" id="certPrev" type="button" aria-label="Precedent">❮</button>
+            <div class="cert-stage">
+                <img id="certModalImage" class="cert-modal-image" src="" alt="Apercu credential">
+                <h3 id="certModalTitle" class="cert-modal-title"></h3>
+                <p id="certModalMeta" class="cert-modal-meta"></p>
+                <p id="certModalCount" class="cert-modal-count"></p>
+            </div>
+            <button class="cert-nav cert-next" id="certNext" type="button" aria-label="Suivant">❯</button>
+        </div>
+    </div>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                        <div class="nav-logo-text">
+                            <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                            <span class="nav-logo-title">Tafita Anaël</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">Développeur Full Stack basé à Madagascar, passionné par la création
+                        d'expériences web modernes, performantes et accessibles.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/tafita37" class="social-link" target="_blank" rel="noopener"
+                            aria-label="GitHub">GH</a>
+                        <a href="https://www.linkedin.com/in/tafita-anael-b3a4392b9/" class="social-link"
+                            target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+                        <a href="mailto:taf.rand37@gmail.com" class="social-link" aria-label="Email">@</a>
+                    </div>
+                </div>
+                <div>
+                    <p class="footer-col-title">Navigation</p>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="skills.html">Compétences</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-col-title">Contact</p>
+                    <ul class="footer-links">
+                        <li><a href="mailto:taf.rand37@gmail.com">taf.rand37@gmail.com</a></li>
+                        <li><a href="#">Madagascar</a></li>
+                        <li><a href="#">Disponible pour missions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 <span class="name-accent">RANDRIAMBOLOLONA Tafita Anaël</span>. Tous droits
+                    réservés.</span>
+                <span>Fait avec <span class="heart">♥</span> & ☕</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/certifications.js"></script>
+</body>
+
+</html>

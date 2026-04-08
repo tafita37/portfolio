@@ -1,0 +1,291 @@
+/* ==============================================
+   CERTIFICATIONS.CSS — Page Certifications
+   ============================================== */
+
+.cert-hero {
+    padding: 140px 0 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cert-hero::before {
+    content: '';
+    position: absolute;
+    top: -120px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 780px;
+    height: 360px;
+    background: radial-gradient(ellipse, rgba(124,58,237,0.14) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.cert-section {
+    padding: 0 0 100px;
+}
+
+.cert-filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.cert-filter {
+    padding: 10px 20px;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    font-size: 0.86rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.cert-filter.active {
+    color: #fff;
+    border-color: transparent;
+    background: var(--gradient);
+    box-shadow: 0 6px 24px rgba(124,58,237,0.3);
+}
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.cert-loading {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--text-muted);
+    padding: 60px 0;
+}
+
+.cert-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.cert-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(124,58,237,0.42);
+    box-shadow: var(--glow-purple);
+}
+
+.cert-image-wrap {
+    position: relative;
+    height: 210px;
+    background: linear-gradient(135deg, rgba(124,58,237,0.2), rgba(6,182,212,0.2));
+    cursor: zoom-in;
+}
+
+.cert-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cert-type {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    border: 1px solid transparent;
+}
+
+.cert-type.certification {
+    background: rgba(6,182,212,0.16);
+    color: var(--cyan);
+    border-color: rgba(6,182,212,0.3);
+}
+
+.cert-type.diplome {
+    background: rgba(245,158,11,0.16);
+    color: var(--amber);
+    border-color: rgba(245,158,11,0.3);
+}
+
+.cert-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cert-title {
+    font-size: 1.01rem;
+    font-weight: 700;
+}
+
+.cert-org {
+    color: var(--purple-light);
+    font-size: 0.86rem;
+    font-weight: 600;
+}
+
+.cert-meta {
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+}
+
+.cert-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 180;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+    padding: 24px 0;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.cert-modal.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+body.cert-modal-open .navbar {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.cert-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(3, 7, 18, 0.86);
+    backdrop-filter: blur(6px);
+}
+
+.cert-modal-dialog {
+    position: relative;
+    width: min(1100px, calc(100vw - 40px));
+    min-height: min(88vh, 850px);
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 56px 1fr 56px;
+    align-items: center;
+    gap: 12px;
+}
+
+.cert-stage {
+    min-height: min(78vh, 720px);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 18px;
+    padding: 44px 18px 46px;
+    background: radial-gradient(circle at top right, rgba(124,58,237,0.2), rgba(8,14,28,0.88));
+    display: grid;
+    grid-template-rows: 1fr auto auto auto;
+    gap: 8px;
+}
+
+.cert-modal-image {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+    justify-self: center;
+    border-radius: 10px;
+    background: rgba(3, 7, 18, 0.5);
+}
+
+.cert-modal-title {
+    margin: 0;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.cert-modal-meta,
+.cert-modal-count {
+    margin: 0;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.86rem;
+}
+
+.cert-modal-close,
+.cert-nav {
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.26);
+    background: rgba(9,16,32,0.8);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.cert-modal-close:hover,
+.cert-nav:hover {
+    transform: translateY(-2px);
+    background: rgba(124,58,237,0.68);
+}
+
+.cert-modal-close {
+    position: absolute;
+    top: -10px;
+    right: -6px;
+    z-index: 2;
+}
+
+@media (max-width: 1024px) {
+    .cert-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cert-modal-dialog {
+        width: calc(100vw - 12px);
+        min-height: min(90vh, 760px);
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr auto;
+        gap: 8px;
+    }
+
+    .cert-stage {
+        min-height: min(78vh, 680px);
+        padding: 44px 12px 48px;
+    }
+
+    .cert-prev,
+    .cert-next {
+        position: absolute;
+        top: calc(50% - 22px);
+        z-index: 2;
+    }
+
+    .cert-prev { left: 6px; }
+    .cert-next { right: 6px; }
+
+    .cert-modal-close {
+        top: 8px;
+        right: 8px;
+    }
+}

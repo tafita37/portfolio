@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio de RANDRIAMBOLOLONA Tafita Anaël — Développeur Full Stack passionné de création web moderne.">
+    <title>RTA | Portfolio — Accueil</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+
+<body>
+
+    <!-- ======================== CANVAS PARTICLES ======================== -->
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="container">
+            <a href="index.html" class="nav-logo" aria-label="Accueil">
+                <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                    <span class="nav-logo-title">Tafita Anaël</span>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">🏠 Accueil</a></li>
+                <li><a href="about.html" class="nav-link">👤 À propos</a></li>
+                <li><a href="projects.html" class="nav-link">🚀 Projets</a></li>
+                <li><a href="skills.html" class="nav-link">⚡ Compétences</a></li>
+                <li><a href="certifications.html" class="nav-link">🎓 Certifications</a></li>
+                <li><a href="contact.html" class="nav-link">✉️ Contact</a></li>
+            </ul>
+
+            <div class="nav-avatar-wrap">
+                <div class="nav-avatar" title="Photo de profil" aria-label="Photo de profil">
+                    <div class="nav-avatar-placeholder">RTA</div>
+                    <img src="assets/img/profile-pic.jpg" alt="Photo de profil" class="nav-avatar-img visible"
+                        id="navAvatarImg">
+                </div>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer le thème clair"
+                    aria-pressed="false" title="Activer le thème clair">
+                    <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-text">Sombre</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+
+                    <!-- Text -->
+                    <div class="hero-text">
+                        <div class="hero-greeting">
+                            <span class="wave">👋</span> Bienvenue sur mon portfolio
+                        </div>
+
+                        <h1 class="hero-name gradient-text">RANDRIAMBOLOLONA</h1>
+                        <p class="hero-firstname">Tafita Anaël</p>
+
+                        <div class="hero-title-wrap">
+                            <span class="hero-title-prefix">Je suis</span>
+                            <span class="hero-typed" id="typedText"></span><span class="cursor"></span>
+                        </div>
+
+                        <p class="hero-desc">
+                            Passionné par la création d'expériences web modernes et performantes.
+                            Je transforme des idées ambitieuses en applications élégantes et fonctionnelles.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="projects.html" class="btn btn-primary">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                Voir mes projets
+                            </a>
+                            <a href="contact.html" class="btn btn-secondary">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                Me contacter
+                            </a>
+                        </div>
+
+                        <div class="hero-stats">
+                            <!-- <div class="hero-stat">
+                        <span class="hero-stat-value" data-count="3" data-suffix="+">&nbsp;</span>
+                        <span class="hero-stat-label">ANS D'EXP.</span>
+                    </div> -->
+                            <div class="hero-stat">
+                                <span class="hero-stat-value" data-count="20" data-suffix="+">&nbsp;</span>
+                                <span class="hero-stat-label">PROJETS</span>
+                            </div>
+                            <div class="hero-stat">
+                                <span class="hero-stat-value" data-count="10" data-suffix="+">&nbsp;</span>
+                                <span class="hero-stat-label">TECHS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo -->
+                    <div class="hero-visual">
+                        <div class="hero-photo-ring">
+                            <!-- Floating badges -->
+                            <div class="tech-badge" style="animation-delay:0s">
+                                <span class="dot" style="background:#f7df1e;"></span> JavaScript
+                            </div>
+                            <div class="tech-badge" style="animation-delay:1.5s">
+                                <span class="dot" style="background:#61dafb;"></span> React
+                            </div>
+                            <div class="tech-badge" style="animation-delay:0.8s">
+                                <span class="dot" style="background:#68a063;"></span> Node.js
+                            </div>
+                            <div class="tech-badge" style="animation-delay:2.2s">
+                                <span class="dot" style="background:#4479a1;"></span> MySQL
+                            </div>
+
+                            <!-- Photo container -->
+                            <div class="hero-photo-container" id="heroPhotoContainer">
+                                <img src="assets/img/profile-pic.jpg" alt="Photo de RANDRIAMBOLOLONA Tafita Anaël"
+                                    class="hero-img visible" id="heroPhotoImg">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator" aria-hidden="true">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span>SCROLL</span>
+            </div>
+        </section>
+
+        <!-- ======================== QUICK INTRO ======================== -->
+        <section class="quick-intro" aria-label="Points forts">
+            <div class="container">
+                <div class="quick-intro-grid">
+                    <div class="quick-card animate-on-scroll delay-1">
+                        <div class="quick-icon">🎯</div>
+                        <h3>Focus & Précision</h3>
+                        <p>Je porte une attention aux détails pour livrer des solutions robustes et maintenables qui
+                            répondent exactement aux besoins.</p>
+                    </div>
+                    <div class="quick-card animate-on-scroll delay-2">
+                        <div class="quick-icon">⚡</div>
+                        <h3>Performance</h3>
+                        <p>Applications rapides et optimisées, de la base de données à l'interface utilisateur, en
+                            passant par l'expérience mobile.</p>
+                    </div>
+                    <div class="quick-card animate-on-scroll delay-3">
+                        <div class="quick-icon">🤝</div>
+                        <h3>Collaboration</h3>
+                        <p>Communication claire, code documenté et esprit d'équipe pour mener à bien les projets dans
+                            les délais impartis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== FEATURED PROJECTS ======================== -->
+        <section class="featured-section" aria-label="Projets en vedette">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Réalisations</div>
+                    <h2 class="section-title">Projets <span class="gradient-text">en vedette</span></h2>
+                    <p class="section-subtitle">Un aperçu de mes travaux les plus représentatifs.</p>
+                </div>
+                <div class="featured-grid animate-on-scroll">
+                    <article class="featured-card">
+                        <div class="featured-card-img">
+                            <div class="featured-slider" data-slider-interval="3600"
+                                aria-label="Captures du projet de gestion commerciale">
+                                <img class="featured-slide active"
+                                    src="assets/img/projects/vienne_agencement/catalogue.png"
+                                    alt="Catalogue des produits" loading="lazy">
+                                <img class="featured-slide" src="assets/img/projects/vienne_agencement/facture.jpeg"
+                                    alt="Facture en PDF" loading="lazy">
+                                <img class="featured-slide"
+                                    src="assets/img/projects/vienne_agencement/import_excel.jpeg" alt="Import Excel"
+                                    loading="lazy">
+                                <img class="featured-slide" src="assets/img/projects/vienne_agencement/login.jpeg"
+                                    alt="Login" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="featured-card-body">
+                            <h3>Application de gestion de proposition commerciale</h3>
+                            <p>
+                                Application Django pour l'automatisation des devis : génération PDF, historique par
+                                client, import Excel, dashboard statistique par commercial, et gestion des droits
+                                utilisateurs.
+                            </p>
+                            <div class="featured-tags">
+                                <span class="badge">Django</span>
+                                <span class="badge badge-cyan">PostgreSQL</span>
+                            </div>
+                            <a href="projects.html" class="featured-link" data-open-gallery="true">
+                                Voir les captures
+                                <svg viewBox="0 0 24 24">
+                                    <line x1="5" y1="12" x2="19" y2="12" />
+                                    <polyline points="12 5 19 12 12 19" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="featured-card">
+                        <div class="featured-card-img">
+                            <div class="featured-slider" data-slider-interval="3200"
+                                aria-label="Captures du projet Task Manager Pro">
+                                <img class="featured-slide active" src="assets/img/projects/GaraGasy/landing_page.jpeg"
+                                    alt="Landing Page" loading="lazy">
+                                <img class="featured-slide" src="assets/img/projects/GaraGasy/rdv.jpeg"
+                                    alt="Capture 3 du projet Task Manager Pro" loading="lazy">
+                                <img class="featured-slide" src="assets/img/projects/GaraGasy/avancement.jpeg"
+                                    alt="Capture 3 du projet Task Manager Pro" loading="lazy">
+                                <img class="featured-slide" src="assets/img/projects/GaraGasy/avancement_detail.jpeg"
+                                    alt="Capture 3 du projet Task Manager Pro" loading="lazy">
+                                <img class="featured-slide" src="assets/img/projects/GaraGasy/performance.jpeg"
+                                    alt="Capture 3 du projet Task Manager Pro" loading="lazy">
+                                <img class="featured-slide" src="assets/img/projects/GaraGasy/login.jpeg" alt="Login"
+                                    loading="lazy">
+                            </div>
+                        </div>
+                        <div class="featured-card-body">
+                            <h3>GaraGasy</h3>
+                            <p>Application de gestion de tâches collaborative avec drag & drop et notifications en temps
+                                réel.</p>
+                            <div class="featured-tags">
+                                <span class="badge">MongoDB</span>
+                                <span class="badge badge-cyan">Express.js</span>
+                                <span class="badge">Angular</span>
+                                <span class="badge badge-cyan">Node.js</span>
+                            </div>
+                            <a href="projects.html" class="featured-link" data-open-gallery="true">
+                                Voir les captures
+                                <svg viewBox="0 0 24 24">
+                                    <line x1="5" y1="12" x2="19" y2="12" />
+                                    <polyline points="12 5 19 12 12 19" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                <div style="text-align:center;margin-top:36px;" class="animate-on-scroll">
+                    <a href="projects.html" class="btn btn-secondary">Voir tous les projets →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== FEATURED GALLERY MODAL ======================== -->
+        <div class="gallery-modal" id="galleryModal" aria-hidden="true" role="dialog" aria-modal="true"
+            aria-label="Galerie du projet">
+            <div class="gallery-backdrop" data-gallery-close="true"></div>
+            <div class="gallery-dialog" role="document">
+                <button class="gallery-close" id="galleryCloseBtn" type="button"
+                    aria-label="Fermer la galerie">✕</button>
+                <button class="gallery-nav gallery-prev" id="galleryPrevBtn" type="button"
+                    aria-label="Image précédente">❮</button>
+                <div class="gallery-stage">
+                    <img id="galleryImage" class="gallery-image" src="" alt="Capture du projet" loading="eager">
+                    <p id="galleryCaption" class="gallery-caption"></p>
+                    <p id="galleryCounter" class="gallery-counter"></p>
+                </div>
+                <button class="gallery-nav gallery-next" id="galleryNextBtn" type="button"
+                    aria-label="Image suivante">❯</button>
+            </div>
+        </div>
+
+        <!-- ======================== CTA SECTION ======================== -->
+        <section class="cta-section" aria-label="Appel à l'action">
+            <div class="container">
+                <div class="cta-box animate-on-scroll">
+                    <h2>Vous avez un <span class="gradient-text">projet en tête ?</span></h2>
+                    <p>Que ce soit une idée de startup, un site vitrine, ou une application web complexe — parlons-en
+                        ensemble !</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                            Démarrer un projet
+                        </a>
+                        <a href="about.html" class="btn btn-secondary">En savoir plus sur moi</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                        <div class="nav-logo-text">
+                            <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                            <span class="nav-logo-title">Tafita Anaël</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        Développeur Full Stack basé à Madagascar, passionné par la création d'expériences web modernes,
+                        performantes et accessibles.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://github.com/tafita37" class="social-link" target="_blank" rel="noopener"
+                            aria-label="GitHub">GH</a>
+                        <a href="https://www.linkedin.com/in/tafita-anael-b3a4392b9/" class="social-link"
+                            target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+                        <a href="mailto:taf.rand37@gmail.com" class="social-link" aria-label="Email">@</a>
+                    </div>
+                </div>
+                <div>
+                    <p class="footer-col-title">Navigation</p>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="skills.html">Compétences</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-col-title">Contact</p>
+                    <ul class="footer-links">
+                        <li><a href="mailto:taf.rand37@gmail.com">taf.rand37@gmail.com</a></li>
+                        <li><a href="#">Madagascar</a></li>
+                        <li><a href="#">Disponible pour missions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 <span class="name-accent">RANDRIAMBOLOLONA Tafita Anaël</span>. Tous droits
+                    réservés.</span>
+                <span>Fait avec <span class="heart">♥</span> & ☕</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>

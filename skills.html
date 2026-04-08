@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Compétences de RANDRIAMBOLOLONA Tafita Anaël — Frontend, Backend, Base de données, Outils DevOps.">
+    <title>RTA | Compétences</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/skills.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="container">
+            <a href="index.html" class="nav-logo" aria-label="Accueil">
+                <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                    <span class="nav-logo-title">Tafita Anaël</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">🏠 Accueil</a></li>
+                <li><a href="about.html" class="nav-link">👤 À propos</a></li>
+                <li><a href="projects.html" class="nav-link">🚀 Projets</a></li>
+                <li><a href="skills.html" class="nav-link">⚡ Compétences</a></li>
+                <li><a href="certifications.html" class="nav-link">🎓 Certifications</a></li>
+                <li><a href="contact.html" class="nav-link">✉️ Contact</a></li>
+            </ul>
+            <div class="nav-avatar-wrap">
+                <div class="nav-avatar" title="Photo de profil" aria-label="Photo de profil">
+                    <div class="nav-avatar-placeholder">RTA</div>
+                    <img src="assets/img/profile-pic.jpg" alt="Photo de profil" class="nav-avatar-img visible"
+                        id="navAvatarImg">
+                </div>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer le thème clair"
+                    aria-pressed="false" title="Activer le thème clair">
+                    <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-text">Sombre</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ======================== MAIN ======================== -->
+    <main>
+
+        <!-- PAGE HERO -->
+        <section class="skills-hero" aria-label="En-tête compétences">
+            <div class="container">
+                <div class="section-tag">Expertise</div>
+                <h1 class="section-title">Mes <span class="gradient-text">Compétences</span></h1>
+                <p class="section-subtitle">Un aperçu de mon stack technique — des technologies que je maîtrise au
+                    quotidien à celles que j'explore activement.</p>
+            </div>
+        </section>
+
+        <!-- OVERVIEW -->
+        <section class="skills-overview" aria-label="Vue d'ensemble">
+            <div class="container">
+                <div class="overview-grid">
+                    <div class="overview-card animate-on-scroll delay-1">
+                        <div class="overview-icon">🌐</div>
+                        <div class="overview-num" data-count="8" data-suffix="+">0</div>
+                        <div class="overview-label">Technologies Front</div>
+                    </div>
+                    <div class="overview-card animate-on-scroll delay-2">
+                        <div class="overview-icon">⚙️</div>
+                        <div class="overview-num" data-count="7" data-suffix="+">0</div>
+                        <div class="overview-label">Technologies Back</div>
+                    </div>
+                    <div class="overview-card animate-on-scroll delay-3">
+                        <div class="overview-icon">🗄️</div>
+                        <div class="overview-num" data-count="4" data-suffix="+">0</div>
+                        <div class="overview-label">Bases de données</div>
+                    </div>
+                    <div class="overview-card animate-on-scroll delay-4">
+                        <div class="overview-icon">🔧</div>
+                        <div class="overview-num" data-count="10" data-suffix="+">0</div>
+                        <div class="overview-label">Outils & DevOps</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS MAIN -->
+        <section class="skills-main" aria-label="Détail des compétences">
+            <div class="container">
+                <div class="skills-categories">
+
+                    <!-- FRONTEND -->
+                    <div class="animate-on-scroll">
+                        <h2 class="skill-category-title">
+                            <div class="skill-category-icon">🌐</div>
+                            Développement Frontend
+                        </h2>
+                        <div class="skills-bars-grid">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🟡</span> JavaScript
+                                        (ES6+)</span>
+                                    <span class="skill-bar-percent">92%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="92" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🌿</span> Vue.js</span>
+                                    <span class="skill-bar-percent">78%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="78" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name">
+                                        <span class="skill-icon">🎨</span> 
+                                        CSS
+                                    </span>
+                                    <span class="skill-bar-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="90" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🌊</span> Bootstrap</span>
+                                    <span class="skill-bar-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="80" style="width:0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BACKEND -->
+                    <div class="animate-on-scroll">
+                        <h2 class="skill-category-title">
+                            <div class="skill-category-icon">⚙️</div>
+                            Développement Backend
+                        </h2>
+                        <div class="skills-bars-grid">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">☕</span> Java</span>
+                                    <span class="skill-bar-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="80" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🐍</span> Python</span>
+                                    <span class="skill-bar-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="85" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🟢</span> Node.js</span>
+                                    <span class="skill-bar-percent">70%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="70" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🐘</span> PHP / Codeiginiter</span>
+                                    <span class="skill-bar-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="75" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🔵</span> REST API</span>
+                                    <span class="skill-bar-percent">88%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="88" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🧩</span> Odoo</span>
+                                    <span class="skill-bar-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="80" style="width:0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATABASES -->
+                    <div class="animate-on-scroll">
+                        <h2 class="skill-category-title">
+                            <div class="skill-category-icon">🗄️</div>
+                            Bases de données
+                        </h2>
+                        <div class="skills-bars-grid">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🐬</span> MySQL /
+                                        MariaDB</span>
+                                    <span class="skill-bar-percent">82%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="82" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🐘</span> PostgreSQL</span>
+                                    <span class="skill-bar-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="75" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🍃</span> MongoDB</span>
+                                    <span class="skill-bar-percent">78%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="78" style="width:0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TOOLS -->
+                    <!-- <div class="animate-on-scroll">
+                        <h2 class="skill-category-title">
+                            <div class="skill-category-icon">🔧</div>
+                            Outils & DevOps
+                        </h2>
+                        <div class="skills-bars-grid">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🐙</span> Git / GitHub</span>
+                                    <span class="skill-bar-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="90" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🐳</span> Docker</span>
+                                    <span class="skill-bar-percent">62%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="62" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🎨</span> Figma</span>
+                                    <span class="skill-bar-percent">70%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="70" style="width:0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span class="skill-bar-name"><span class="skill-icon">🐧</span> Linux / Bash</span>
+                                    <span class="skill-bar-percent">68%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" data-percent="68" style="width:0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div> -->
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TECH PILLS -->
+        <section class="techs-section" aria-label="Technologies maîtrisées">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Stack complet</div>
+                    <h2 class="section-title">Toutes mes <span class="gradient-text">technologies</span></h2>
+                </div>
+                <div class="techs-grid animate-on-scroll">
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🟡</div>
+                        <div class="tech-pill-name">JavaScript</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">⚛️</div>
+                        <div class="tech-pill-name">React</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🌿</div>
+                        <div class="tech-pill-name">Vue.js</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🟢</div>
+                        <div class="tech-pill-name">Node.js</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🚂</div>
+                        <div class="tech-pill-name">Express</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🐍</div>
+                        <div class="tech-pill-name">Python</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🐘</div>
+                        <div class="tech-pill-name">PHP</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🔴</div>
+                        <div class="tech-pill-name">Codeigniter</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">☕</div>
+                        <div class="tech-pill-name">Java</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🎨</div>
+                        <div class="tech-pill-name">CSS</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🌊</div>
+                        <div class="tech-pill-name">Bootsrap</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🐬</div>
+                        <div class="tech-pill-name">MySQL</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🍃</div>
+                        <div class="tech-pill-name">MongoDB</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🐘</div>
+                        <div class="tech-pill-name">PostgreSQL</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🐙</div>
+                        <div class="tech-pill-name">Git</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🧩</div>
+                        <div class="tech-pill-name">Odoo</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">🐳</div>
+                        <div class="tech-pill-name">Docker</div>
+                    </div>
+                    <div class="tech-pill">
+                        <div class="tech-pill-icon">📬</div>
+                        <div class="tech-pill-name">Postman</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNING SECTION -->
+        <section class="learning-section" aria-label="En cours d'apprentissage">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Toujours apprendre</div>
+                    <h2 class="section-title">En cours <span class="gradient-text">d'apprentissage</span></h2>
+                    <p class="section-subtitle">Je me tiens constamment à jour avec les nouvelles technologies.</p>
+                </div>
+                <div class="learning-grid">
+                    <div class="learning-card animate-on-scroll delay-1">
+                        <div class="learning-icon">☸️</div>
+                        <div class="learning-content">
+                            <h4>Flutter</h4>
+                            <p>Développement mobile multiplateforme avec une UI fluide et des performances natives.</p>
+                            <span class="learning-badge">Mobile</span>
+                        </div>
+                    </div>
+                    <div class="learning-card animate-on-scroll delay-2">
+                        <div class="learning-icon">🤖</div>
+                        <div class="learning-content">
+                            <h4>Machine Learning</h4>
+                            <p>Intégration de modèles ML dans des applications web et mobiles avec Python & TensorFlow.</p>
+                            <span class="learning-badge">En cours</span>
+                        </div>
+                    </div>
+                    <div class="learning-card animate-on-scroll delay-3">
+                        <div class="learning-icon">⚡</div>
+                        <div class="learning-content">
+                            <h4>React Native</h4>
+                            <p>Création d'applications mobiles cross-platform avec une base JavaScript/React.</p>
+                            <span class="learning-badge">Mobile</span>
+                        </div>
+                    </div>
+                    <div class="learning-card animate-on-scroll delay-1">
+                        <div class="learning-icon">🌐</div>
+                        <div class="learning-content">
+                            <h4>Web3 & Blockchain</h4>
+                            <p>Développement d'applications décentralisées et smart contracts.</p>
+                            <span class="learning-badge">Exploration</span>
+                        </div>
+                    </div>
+                    <div class="learning-card animate-on-scroll delay-2">
+                        <div class="learning-icon">📊</div>
+                        <div class="learning-content">
+                            <h4>Data Engineering</h4>
+                            <p>Pipelines de données, ETL et visualisations avec Apache Spark.</p>
+                            <span class="learning-badge">En cours</span>
+                        </div>
+                    </div>
+                    <div class="learning-card animate-on-scroll delay-3">
+                        <div class="learning-icon">🔐</div>
+                        <div class="learning-content">
+                            <h4>Cybersécurité</h4>
+                            <p>Pentesting, audit de sécurité et bonnes pratiques OWASP avancées.</p>
+                            <span class="learning-badge">En cours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                        <div class="nav-logo-text">
+                            <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                            <span class="nav-logo-title">Tafita Anaël</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">Développeur Full Stack basé à Madagascar, passionné par la création
+                        d'expériences web modernes, performantes et accessibles.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/tafita37" class="social-link" target="_blank" rel="noopener"
+                            aria-label="GitHub">GH</a>
+                        <a href="https://www.linkedin.com/in/tafita-anael-b3a4392b9/" class="social-link"
+                            target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+                        <a href="mailto:taf.rand37@gmail.com" class="social-link" aria-label="Email">@</a>
+                    </div>
+                </div>
+                <div>
+                    <p class="footer-col-title">Navigation</p>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="skills.html">Compétences</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-col-title">Contact</p>
+                    <ul class="footer-links">
+                        <li><a href="mailto:taf.rand37@gmail.com">taf.rand37@gmail.com</a></li>
+                        <li><a href="#">Madagascar</a></li>
+                        <li><a href="#">Disponible pour missions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 <span class="name-accent">RANDRIAMBOLOLONA Tafita Anaël</span>. Tous droits
+                    réservés.</span>
+                <span>Fait avec <span class="heart">♥</span> & ☕</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/skills.js"></script>
+</body>
+
+</html>

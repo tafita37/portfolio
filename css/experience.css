@@ -1,0 +1,337 @@
+/* ==============================================
+   EXPERIENCE.CSS — Page Expériences
+   ============================================== */
+
+/* ==================== HERO EXPERIENCE ==================== */
+.experience-hero {
+    padding: 140px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+.experience-hero::before {
+    content: '';
+    position: absolute;
+    top: -200px; left: -200px;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(124,58,237,0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.experience-hero .container {
+    text-align: center;
+}
+
+.experience-hero .section-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.experience-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.experience-hero p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ==================== TIMELINE ==================== */
+.experience-timeline {
+    padding: 80px 0;
+    position: relative;
+}
+
+.timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--purple-light), var(--text-tertiary));
+    border-radius: 10px;
+}
+
+/* Timeline items */
+.timeline-item {
+    position: relative;
+    padding-left: 100px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: -8px;
+    top: 0;
+    width: 16px;
+    height: 16px;
+    background: var(--purple-light);
+    border: 3px solid var(--bg);
+    border-radius: 50%;
+    box-shadow: 0 0 0 8px rgba(124, 58, 237, 0.1);
+    transition: var(--transition);
+}
+
+.timeline-item:hover .timeline-marker {
+    background: var(--cyan);
+    box-shadow: 0 0 20px rgba(34, 211, 238, 0.5);
+    transform: scale(1.3);
+}
+
+/* Timeline content */
+.timeline-content {
+    flex: 1;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.timeline-item.animate-on-scroll .timeline-content {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.timeline-item.animate-on-scroll.delay-1 .timeline-content {
+    animation-delay: 0.1s;
+}
+
+.timeline-item.animate-on-scroll.delay-2 .timeline-content {
+    animation-delay: 0.2s;
+}
+
+/* Experience Card */
+.exp-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 32px;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.exp-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--purple-light), var(--cyan));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.6s ease;
+}
+
+.exp-card:hover {
+    border-color: var(--purple-light);
+    box-shadow: var(--glow-purple);
+}
+
+.exp-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* Experience header */
+.exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 16px;
+}
+
+.exp-title-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.exp-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.exp-company {
+    font-size: 0.95rem;
+    color: var(--purple-light);
+    font-weight: 600;
+}
+
+.exp-company-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.exp-company-logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    object-fit: contain;
+    background: var(--bg);
+    border: 1px solid var(--border-color);
+    padding: 4px;
+    flex-shrink: 0;
+}
+
+.exp-period {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    white-space: nowrap;
+    padding: 4px 12px;
+    background: var(--bg);
+    border-radius: 6px;
+}
+
+/* Experience description */
+.exp-description {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin: 0 0 16px;
+    font-size: 0.95rem;
+}
+
+/* Skills tags */
+.exp-skills {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.skill-tag {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--cyan);
+    background: rgba(34, 211, 238, 0.1);
+    border: 1px solid rgba(34, 211, 238, 0.3);
+    padding: 4px 12px;
+    border-radius: 20px;
+    transition: var(--transition);
+}
+
+.skill-tag:hover {
+    background: rgba(34, 211, 238, 0.2);
+    border-color: var(--cyan);
+    box-shadow: 0 0 12px rgba(34, 211, 238, 0.3);
+}
+
+/* ==================== CTA SECTION ==================== */
+.cta-section {
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-section::after {
+    content: '';
+    position: absolute;
+    bottom: -200px; right: -200px;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(124,58,237,0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.cta-content {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 60px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    transition: var(--transition);
+}
+
+.cta-content:hover {
+    border-color: var(--purple-light);
+    box-shadow: var(--glow-purple);
+}
+
+.cta-content h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: var(--text-primary);
+}
+
+.cta-content p {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+    line-height: 1.6;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 768px) {
+    .experience-hero {
+        padding: 100px 0 60px;
+    }
+
+    .timeline::before {
+        left: 15px;
+    }
+
+    .timeline-item {
+        padding-left: 70px;
+    }
+
+    .exp-header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .exp-period {
+        padding-right: 8px;
+        padding-left: 8px;
+    }
+
+    .exp-card {
+        padding: 24px;
+    }
+
+    .exp-title {
+        font-size: 1.1rem;
+    }
+
+    .exp-company-logo {
+        width: 30px;
+        height: 30px;
+    }
+
+    .cta-content {
+        padding: 40px 24px;
+    }
+
+    .cta-content h2 {
+        font-size: 1.6rem;
+    }
+
+    .cta-content p {
+        font-size: 0.95rem;
+    }
+}

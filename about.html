@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="À propos de RANDRIAMBOLOLONA Tafita Anaël — Développeur Full Stack, parcours, valeurs et langues.">
+    <title>RTA | À propos</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="container">
+            <a href="index.html" class="nav-logo" aria-label="Accueil">
+                <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                    <span class="nav-logo-title">Tafita Anaël</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">🏠 Accueil</a></li>
+                <li><a href="about.html" class="nav-link">👤 À propos</a></li>
+                <li><a href="projects.html" class="nav-link">🚀 Projets</a></li>
+                <li><a href="skills.html" class="nav-link">⚡ Compétences</a></li>
+                <li><a href="certifications.html" class="nav-link">🎓 Certifications</a></li>
+                <li><a href="contact.html" class="nav-link">✉️ Contact</a></li>
+            </ul>
+            <div class="nav-avatar-wrap">
+                <div class="nav-avatar" title="Photo de profil" aria-label="Photo de profil">
+                    <div class="nav-avatar-placeholder">RTA</div>
+                    <img src="assets/img/profile-pic.jpg" alt="Photo de profil" class="nav-avatar-img visible"
+                        id="navAvatarImg">
+                </div>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer le thème clair"
+                    aria-pressed="false" title="Activer le thème clair">
+                    <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-text">Sombre</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ======================== MAIN ======================== -->
+    <main>
+
+        <!-- HERO ABOUT -->
+        <section class="about-hero" aria-label="Présentation">
+            <div class="container">
+                <div class="about-hero-grid">
+
+                    <!-- Photo side -->
+                    <div class="about-photo-side animate-on-scroll">
+                        <div class="about-photo-container" id="aboutPhotoContainer">
+                            <div class="about-photo-frame">
+                                <img src="assets/img/profile-pic.jpg" alt="Photo de RANDRIAMBOLOLONA Tafita Anaël"
+                                    class="about-photo-img visible" id="aboutPhotoImg">
+                            </div>
+                        </div>
+
+                        <!-- Info chips -->
+                        <div class="about-info-cards">
+                            <div class="info-chip"><span>📍</span><span>Madagascar</span></div>
+                            <div class="info-chip"><span>💼</span><span>Développeur</span></div>
+                            <div class="info-chip"><span>🎓</span><span>Bac+4</span></div>
+                            <div class="info-chip"><span>✅</span><span>Disponible</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Text side -->
+                    <div class="about-text-side animate-on-scroll delay-2">
+                        <div class="about-pre-title">À propos de moi</div>
+                        <h1 class="about-title">
+                            Passionné par le<br>
+                            <span class="gradient-text">développement web</span>
+                        </h1>
+
+                        <p class="about-desc">
+                            Je m'appelle <strong>RANDRIAMBOLOLONA Tafita Anaël</strong>, développeur Full Stack basé à
+                            Madagascar.
+                            Depuis mes débuts dans le développement, j'ai eu la chance de travailler sur des projets
+                            variés —
+                            des sites vitrine aux applications web complexes en passant par des APIs robustes.
+                        </p>
+
+                        <p class="about-desc">
+                            Ma philosophie ? Écrire du code propre, maintenable et performant.
+                            Chaque projet est une opportunité d'apprendre quelque chose de nouveau
+                            et de repousser mes limites techniques et créatives.
+                        </p>
+
+                        <blockquote class="about-highlight">
+                            « Le bon code n'est pas seulement fonctionnel — il est lisible, testable et conçu
+                            pour évoluer avec les besoins du projet. »
+                        </blockquote>
+
+                        <p class="about-desc">
+                            En dehors du code, je m'intéresse à l'UI/UX design, à l'open-source
+                            et à la veille technologique. J'adore partager mes connaissances
+                            et contribuer à la communauté des développeurs.
+                        </p>
+
+                        <div class="about-actions">
+                            <a href="contact.html" class="btn btn-primary">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                Me contacter
+                            </a>
+                            <a href="#" class="btn btn-secondary" download>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                    <polyline points="7 10 12 15 17 10" />
+                                    <line x1="12" y1="15" x2="12" y2="3" />
+                                </svg>
+                                Télécharger CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VALUES SECTION -->
+        <section class="values-section" aria-label="Mes valeurs">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Ce qui me définit</div>
+                    <h2 class="section-title">Mes <span class="gradient-text">valeurs</span></h2>
+                </div>
+                <div class="values-grid">
+                    <div class="value-card animate-on-scroll delay-1">
+                        <span class="value-icon">🔥</span>
+                        <h3>Passion</h3>
+                        <p>Le développement est plus qu'un métier. Chaque ligne de code est une opportunité de créer
+                            quelque chose d'utile et de beau.</p>
+                    </div>
+                    <div class="value-card animate-on-scroll delay-2">
+                        <span class="value-icon">📐</span>
+                        <h3>Rigueur</h3>
+                        <p>Architecture réfléchie, tests soignés et documentation claire. Je crois en un code de qualité
+                            qui dure dans le temps.</p>
+                    </div>
+                    <div class="value-card animate-on-scroll delay-3">
+                        <span class="value-icon">🌱</span>
+                        <h3>Apprentissage continu</h3>
+                        <p>La tech évolue vite. Je me tiens constamment à jour avec les nouvelles technologies,
+                            frameworks et bonnes pratiques.</p>
+                    </div>
+                    <div class="value-card animate-on-scroll delay-1">
+                        <span class="value-icon">🤝</span>
+                        <h3>Collaboration</h3>
+                        <p>Les meilleurs résultats naissent du travail d'équipe. J'accorde une grande importance à la
+                            communication et au respect mutuel.</p>
+                    </div>
+                    <div class="value-card animate-on-scroll delay-2">
+                        <span class="value-icon">🎨</span>
+                        <h3>Créativité</h3>
+                        <p>Résoudre des problèmes complexes avec des solutions élégantes. J'aime quand le code et le
+                            design se rejoignent harmonieusement.</p>
+                    </div>
+                    <div class="value-card animate-on-scroll delay-3">
+                        <span class="value-icon">🔒</span>
+                        <h3>Sécurité</h3>
+                        <p>La sécurité n'est pas un ajout de dernière minute. Je l'intègre dès la conception pour
+                            protéger les utilisateurs et les données.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMELINE SECTION -->
+        <section class="timeline-section" aria-label="Mon parcours">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Parcours</div>
+                    <h2 class="section-title">Mon <span class="gradient-text">expérience</span></h2>
+                </div>
+                <div class="timeline">
+
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <div class="timeline-date">Octobre 2025 - Aujourd'hui</div>
+                            <div class="timeline-title">Stagiaire en développement d'application</div>
+                            <div class="timeline-company">Stage</div>
+                            <p class="timeline-desc">
+                                Plateforme complète développée avec Django & Vue.js pour la gestion centralisée des
+                                dossiers d'infractions : import Excel adaptatif (quel que soit le format),
+                                gestion des personnes morales/physiques avec export PDF, suivi des dossiers par
+                                infraction,
+                                statistiques sur l'évolution de la criminalité, messagerie sécurisée entre entités,
+                                recherche multicritères, système de vote et de proposition d'améliorations,
+                                et déploiement sécurisé avec VPN.
+                            </p>
+                        </div>
+                        <div class="timeline-spacer">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-empty"></div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-empty"></div>
+                        <div class="timeline-spacer">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Juin 2024 - Octobre 2024</div>
+                            <div class="timeline-title">
+                                Stagiaire en développement informatique
+                            </div>
+                            <div class="timeline-company">Stage</div>
+                            <p class="timeline-desc">
+                                Plateforme complète développée avec Django & Vue.js 
+                                pour la gestion centralisée des dossiers 
+                                d'infractions : import Excel 
+                                adaptatif (quel que soit le format), gestion des 
+                                personnes morales/physiques avec export PDF, suivi 
+                                des dossiers par infraction, statistiques sur 
+                                l'évolution de la criminalité, messagerie sécurisée 
+                                entre entités, recherche multicritères, système de 
+                                vote et de proposition d'améliorations, et 
+                                déploiement sécurisé avec VPN.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- LANGUAGES SECTION -->
+        <section class="languages-section" aria-label="Langues parlées">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Langues</div>
+                    <h2 class="section-title">Je parle <span class="gradient-text">plusieurs langues</span></h2>
+                </div>
+                <div class="languages-grid">
+                    <div class="lang-card animate-on-scroll delay-1">
+                        <div class="lang-flag">🇲🇬</div>
+                        <div class="lang-name">Malagasy</div>
+                        <div class="lang-level">Langue maternelle</div>
+                        <div class="lang-bar">
+                            <div class="lang-bar-fill" data-width="100%" style="width:0%"></div>
+                        </div>
+                    </div>
+                    <div class="lang-card animate-on-scroll delay-2">
+                        <div class="lang-flag">🇫🇷</div>
+                        <div class="lang-name">Français</div>
+                        <div class="lang-level">Courant (C1)</div>
+                        <div class="lang-bar">
+                            <div class="lang-bar-fill" data-width="92%" style="width:0%"></div>
+                        </div>
+                    </div>
+                    <div class="lang-card animate-on-scroll delay-3">
+                        <div class="lang-flag">🇬🇧</div>
+                        <div class="lang-name">Anglais</div>
+                        <div class="lang-level">Intermédiaire (B1)</div>
+                        <div class="lang-bar">
+                            <div class="lang-bar-fill" data-width="60%" style="width:0%"></div>
+                        </div>
+                    </div>
+                    <div class="lang-card animate-on-scroll delay-4">
+                        <div class="lang-flag">💻</div>
+                        <div class="lang-name">Code</div>
+                        <div class="lang-level">Natif 😄</div>
+                        <div class="lang-bar">
+                            <div class="lang-bar-fill" data-width="95%" style="width:0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                        <div class="nav-logo-text">
+                            <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                            <span class="nav-logo-title">Tafita Anaël</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">Développeur Full Stack basé à Madagascar, passionné par la création
+                        d'expériences web modernes, performantes et accessibles.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/tafita37" class="social-link" target="_blank" rel="noopener"
+                            aria-label="GitHub">GH</a>
+                        <a href="https://www.linkedin.com/in/tafita-anael-b3a4392b9/" class="social-link"
+                            target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+                        <a href="mailto:taf.rand37@gmail.com" class="social-link" aria-label="Email">@</a>
+                    </div>
+                </div>
+                <div>
+                    <p class="footer-col-title">Navigation</p>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="skills.html">Compétences</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-col-title">Contact</p>
+                    <ul class="footer-links">
+                        <li><a href="mailto:taf.rand37@gmail.com">taf.rand37@gmail.com</a></li>
+                        <li><a href="#">Madagascar</a></li>
+                        <li><a href="#">Disponible pour missions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 <span class="name-accent">RANDRIAMBOLOLONA Tafita Anaël</span>. Tous droits
+                    réservés.</span>
+                <span>Fait avec <span class="heart">♥</span> & ☕</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/about.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Projets de RANDRIAMBOLOLONA Tafita Anaël — Applications web, APIs, applications mobiles et plus encore.">
+    <title>RTA | Projets</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="container">
+            <a href="index.html" class="nav-logo" aria-label="Accueil">
+                <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                    <span class="nav-logo-title">Tafita Anaël</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">🏠 Accueil</a></li>
+                <li><a href="about.html" class="nav-link">👤 À propos</a></li>
+                <li><a href="projects.html" class="nav-link">🚀 Projets</a></li>
+                <li><a href="skills.html" class="nav-link">⚡ Compétences</a></li>
+                <li><a href="certifications.html" class="nav-link">🎓 Certifications</a></li>
+                <li><a href="contact.html" class="nav-link">✉️ Contact</a></li>
+            </ul>
+            <div class="nav-avatar-wrap">
+                <div class="nav-avatar" title="Photo de profil" aria-label="Photo de profil">
+                    <div class="nav-avatar-placeholder">RTA</div>
+                    <img src="assets/img/profile-pic.jpg" alt="Photo de profil" class="nav-avatar-img visible"
+                        id="navAvatarImg">
+                </div>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer le thème clair"
+                    aria-pressed="false" title="Activer le thème clair">
+                    <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-text">Sombre</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ======================== MAIN ======================== -->
+    <main>
+
+        <!-- PAGE HERO -->
+        <section class="projects-hero" aria-label="En-tête projets">
+            <div class="container">
+                <div class="section-tag">Portfolio</div>
+                <h1>Mes <span class="gradient-text">Projets</span></h1>
+                <p>Une sélection de mes réalisations — des applications web aux APIs, en passant par des projets mobiles
+                    innovants.</p>
+            </div>
+        </section>
+
+        <!-- FILTER TABS -->
+        <!-- <section class="filter-section" aria-label="Filtres de projets">
+            <div class="container">
+                <div class="filter-tabs" role="tablist" aria-label="Filtrer par catégorie">
+                    <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+                        ✨ Tous <span class="filter-count">0</span>
+                    </button>
+                    <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+                        🌐 Web <span class="filter-count">0</span>
+                    </button>
+                    <button class="filter-btn" data-filter="app" role="tab" aria-selected="false">
+                        📱 Applications <span class="filter-count">0</span>
+                    </button>
+                    <button class="filter-btn" data-filter="api" role="tab" aria-selected="false">
+                        🔌 API & Backend <span class="filter-count">0</span>
+                    </button>
+                    <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">
+                        📲 Mobile <span class="filter-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- PROJECTS GRID (filled by JS) -->
+        <section class="projects-section" aria-label="Liste des projets">
+            <div class="container">
+                <div class="projects-grid" id="projectsGrid" aria-live="polite" aria-label="Projets">
+                    <!-- Populated by projects.js -->
+                    <div style="grid-column:1/-1;text-align:center;padding:60px;color:var(--text-muted);">
+                        <p>Chargement des projets…</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA CONTACT -->
+        <section style="padding:0 0 100px;" aria-label="Collaborer">
+            <div class="container">
+                <div class="cta-box animate-on-scroll"
+                    style="background:var(--gradient-soft);border:1px solid var(--border-color);border-radius:var(--radius-xl);padding:60px;text-align:center;position:relative;overflow:hidden;">
+                    <h2 style="font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:14px;">Vous avez un <span
+                            class="gradient-text">projet similaire ?</span></h2>
+                    <p style="color:var(--text-secondary);max-width:480px;margin:0 auto 28px;">Discutons de vos idées et
+                        voyons ensemble comment les concrétiser avec les meilleures technologies.</p>
+                    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+                        <a href="contact.html" class="btn btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                            Collaborer ensemble
+                        </a>
+                        <a href="about.html" class="btn btn-secondary">En savoir plus sur moi</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <img src="assets/img/logo.svg" alt="Logo RTA" class="nav-logo-img">
+                        <div class="nav-logo-text">
+                            <span class="nav-logo-name">RANDRIAMBOLOLONA</span>
+                            <span class="nav-logo-title">Tafita Anaël</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">Développeur Full Stack basé à Madagascar, passionné par la création
+                        d'expériences web modernes, performantes et accessibles.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/tafita37" class="social-link" target="_blank" rel="noopener"
+                            aria-label="GitHub">GH</a>
+                        <a href="https://www.linkedin.com/in/tafita-anael-b3a4392b9/" class="social-link"
+                            target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+                        <a href="mailto:taf.rand37@gmail.com" class="social-link" aria-label="Email">@</a>
+                    </div>
+                </div>
+                <div>
+                    <p class="footer-col-title">Navigation</p>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="skills.html">Compétences</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-col-title">Contact</p>
+                    <ul class="footer-links">
+                        <li><a href="mailto:taf.rand37@gmail.com">taf.rand37@gmail.com</a></li>
+                        <li><a href="#">Madagascar</a></li>
+                        <li><a href="#">Disponible pour missions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 <span class="name-accent">RANDRIAMBOLOLONA Tafita Anaël</span>. Tous droits
+                    réservés.</span>
+                <span>Fait avec <span class="heart">♥</span> & ☕</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+
+</html>
